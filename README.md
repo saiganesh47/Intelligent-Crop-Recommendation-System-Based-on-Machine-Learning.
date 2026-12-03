@@ -65,6 +65,7 @@ Software Requirements
 📂 Project Structure
 
 Recommended folder structure:
+```
 
 Intelligent-Crop-Recommendation-System/
 │
@@ -93,7 +94,7 @@ Intelligent-Crop-Recommendation-System/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-
+```
 Note: This is a suggested structure. Adjust filenames according to your actual implementation.
 
 📊 Dataset Description
